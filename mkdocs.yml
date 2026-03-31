@@ -1,0 +1,65 @@
+site_name: MCPRuntime
+site_description: Production-grade Python runtime for the Model Context Protocol
+strict: true
+
+repo_name: hassansaleem-aptly/mcpruntime
+repo_url: https://github.com/hassansaleem-aptly/mcpruntime
+edit_uri: edit/main/docs/
+site_url: https://hassansaleem-aptly.github.io/mcpruntime
+
+nav:
+  - Introduction: index.md
+  - Installation: installation.md
+  - Architecture: ../ARCHITECTURE.md
+  - Migration Guide: migration.md
+  - Documentation:
+      - Concepts: concepts.md
+      - Low-Level Server: low-level-server.md
+      - Authorization: authorization.md
+      - Testing: testing.md
+  - Experimental:
+      - Overview: experimental/index.md
+      - Tasks: experimental/tasks.md
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+  - gen-files:
+      scripts:
+        - docs/hooks/gen_ref_pages.py
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list

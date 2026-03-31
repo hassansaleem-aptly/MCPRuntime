@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+.eggs/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# uv
+.uv/
+uv.lock
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+*.cover
+*.log
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+.pyright/
+pyrightconfig.json
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Docs
+site/
+.cache/
+
+# Distribution
+*.tar.gz
+*.whl
+
+# Secrets
+.env.local
+.env.production
+*.pem
+*.key
+
+# SQLite test databases
+*.db
+
+# Node (for npx MCP Inspector)
+node_modules/
